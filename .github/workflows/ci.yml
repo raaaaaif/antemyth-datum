@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Dataset Provenance, Typecheck, Tests & Bundle Budget
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Validate static corridor dataset & SHA-256 provenance
+        run: python3 etl/validate_dataset.py --check-size --max-gz-mb 1.5
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+          cache-dependency-path: app/package-lock.json
+
+      - name: Install, typecheck, test, build & verify bundle budgets
+        run: cd app && npm ci && npm run typecheck && npm run test && npm run build && npm run check:budget

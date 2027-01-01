@@ -1,0 +1,307 @@
+{
+  "project": "ANTEMYTH // DATUM",
+  "schemaVersion": "1.0.0",
+  "buildTimestamp": "2026-12-31T03:38:42Z",
+  "upstreamSources": [
+    {
+      "key": "peeringdb_fac",
+      "name": "PeeringDB Carrier Hotels & Benchmarks",
+      "url": "https://www.peeringdb.com/api/fac?id__in=10,36,16,38,350,9,120,670,1671,1,864,10823",
+      "auth": "none",
+      "recordCount": 12,
+      "cachedFile": "etl/cache/peeringdb_fac.json.gz"
+    },
+    {
+      "key": "nyc_pluto_industrial",
+      "name": "NYC PLUTO Industrial Parcels (64uk-42ks)",
+      "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json",
+      "auth": "none",
+      "recordCount": 2956,
+      "cachedFile": "etl/cache/nyc_pluto_industrial.json.gz"
+    },
+    {
+      "key": "nyc_ll84_2025",
+      "name": "NYC LL84 Annual 2025 (5zyy-y8am)",
+      "url": "https://data.cityofnewyork.us/resource/5zyy-y8am.json",
+      "auth": "none",
+      "recordCount": 43016,
+      "cachedFile": "etl/cache/nyc_ll84_2025.json.gz"
+    },
+    {
+      "key": "nyc_ll84_2024",
+      "name": "NYC LL84 Annual 2024 (5zyy-y8am)",
+      "url": "https://data.cityofnewyork.us/resource/5zyy-y8am.json",
+      "auth": "none",
+      "recordCount": 39090,
+      "cachedFile": "etl/cache/nyc_ll84_2024.json.gz"
+    },
+    {
+      "key": "nyc_ll84_monthly",
+      "name": "NYC LL84 Monthly Electricity (fvp3-gcb2)",
+      "url": "https://data.cityofnewyork.us/resource/fvp3-gcb2.json",
+      "auth": "none",
+      "recordCount": 32196,
+      "cachedFile": "etl/cache/nyc_ll84_monthly.json.gz"
+    },
+    {
+      "key": "nyc_dob_apps",
+      "name": "NYC DOB NOW Electrical Applications (dm9a-ab7w)",
+      "url": "https://data.cityofnewyork.us/resource/dm9a-ab7w.json",
+      "auth": "none",
+      "recordCount": 7101,
+      "cachedFile": "etl/cache/nyc_dob_apps.json.gz"
+    },
+    {
+      "key": "nyc_dob_details",
+      "name": "NYC DOB NOW Electrical Details (xmmq-y7za)",
+      "url": "https://data.cityofnewyork.us/resource/xmmq-y7za.json",
+      "auth": "none",
+      "recordCount": 1670,
+      "cachedFile": "etl/cache/nyc_dob_details.json.gz"
+    },
+    {
+      "key": "coned_networks_lcsd",
+      "name": "ConEd Networks LCSD (CECONY_NetworkLCSD_Prod/0)",
+      "url": "https://services.arcgis.com/ciPnsNFi1JLWVjva/ArcGIS/rest/services/CECONY_NetworkLCSD_Prod/FeatureServer/0/query",
+      "auth": "none",
+      "recordCount": 89,
+      "cachedFile": "etl/cache/coned_networks_lcsd.json.gz"
+    },
+    {
+      "key": "coned_nws_networks",
+      "name": "ConEd NWS Constrained Networks (CE_NWS_Networks_Prod/0)",
+      "url": "https://services.arcgis.com/ciPnsNFi1JLWVjva/ArcGIS/rest/services/CE_NWS_Networks_Prod/FeatureServer/0/query",
+      "auth": "none",
+      "recordCount": 12,
+      "cachedFile": "etl/cache/coned_nws_networks.json.gz"
+    },
+    {
+      "key": "coned_evm_460v",
+      "name": "ConEd 460V Load-Capacity Transformers (CECONY_EVM_Prod/0)",
+      "url": "https://services.arcgis.com/ciPnsNFi1JLWVjva/ArcGIS/rest/services/CECONY_EVM_Prod/FeatureServer/0/query",
+      "auth": "none",
+      "recordCount": 2932,
+      "cachedFile": "etl/cache/coned_evm_460v.json.gz"
+    },
+    {
+      "key": "nyc_nyzd_residential",
+      "name": "NYC DCP Residential Zoning Districts (nyzd R*)",
+      "url": "https://services5.arcgis.com/GfwWNkhOj9bNBqoJ/arcgis/rest/services/nyzd/FeatureServer/0/query",
+      "auth": "none",
+      "recordCount": 2752,
+      "cachedFile": "etl/cache/nyc_nyzd_residential.json.gz"
+    },
+    {
+      "key": "njgin_mod4_4b_1m",
+      "name": "NJGIN MOD-IV Class 4B Parcels (IMPRVT_VAL >= $1M)",
+      "url": "https://services2.arcgis.com/XVOqAjTOJ5P6ngMu/arcgis/rest/services/Parcels_Composite_NJ_WM/FeatureServer/0/query",
+      "auth": "none",
+      "recordCount": 2527,
+      "cachedFile": "etl/cache/njgin_mod4_4b_1m.json.gz"
+    },
+    {
+      "key": "njdep_utilities_10",
+      "name": "NJDEP Electric Utility Territories (Utilities/10)",
+      "url": "https://mapsdep.nj.gov/arcgis/rest/services/Features/Utilities/MapServer/10/query",
+      "auth": "none",
+      "recordCount": 51,
+      "cachedFile": "etl/cache/njdep_utilities_10.json.gz"
+    },
+    {
+      "key": "njsea_meadowlands",
+      "name": "NJSEA Meadowlands District Boundary (MapServer/7)",
+      "url": "https://maps.nj.gov/arcgis/rest/services/Framework/Government_Boundaries/MapServer/7/query",
+      "auth": "none",
+      "recordCount": 1,
+      "cachedFile": "etl/cache/njsea_meadowlands.json.gz"
+    },
+    {
+      "key": "njdep_uez_24",
+      "name": "NJDEP Urban Enterprise Zones (Government/24)",
+      "url": "https://mapsdep.nj.gov/arcgis/rest/services/Features/Government/MapServer/24/query",
+      "auth": "none",
+      "recordCount": 18,
+      "cachedFile": "etl/cache/njdep_uez_24.json.gz"
+    },
+    {
+      "key": "njdep_landlu15_res",
+      "name": "NJDEP 2015 Residential Land Use (Land_lu/13)",
+      "url": "https://mapsdep.nj.gov/arcgis/rest/services/Features/Land_lu/MapServer/13/query",
+      "auth": "none",
+      "recordCount": 9997,
+      "cachedFile": "etl/cache/njdep_landlu15_res.json.gz"
+    },
+    {
+      "key": "njdep_hydro43_sfha_x500",
+      "name": "NJDEP Flood Hazard Areas (Hydrography/43)",
+      "url": "https://mapsdep.nj.gov/arcgis/rest/services/Features/Hydrography/MapServer/43/query",
+      "auth": "none",
+      "recordCount": 19232,
+      "cachedFile": "etl/cache/njdep_hydro43_sfha_x500.json.gz"
+    },
+    {
+      "key": "fema_nfhl_l28",
+      "name": "FEMA NFHL Layer 28 (SFHA + STATIC_BFE)",
+      "url": "https://hazards.fema.gov/arcgis/rest/services/public/NFHL/MapServer/28/query",
+      "auth": "none",
+      "recordCount": 804,
+      "cachedFile": "etl/cache/fema_nfhl_l28.json.gz"
+    },
+    {
+      "key": "nyc_borough_boundary",
+      "name": "NYC Borough Boundaries (NYC_Borough_Boundary/0)",
+      "url": "https://services5.arcgis.com/GfwWNkhOj9bNBqoJ/arcgis/rest/services/NYC_Borough_Boundary/FeatureServer/0/query",
+      "auth": "none",
+      "recordCount": 5,
+      "cachedFile": "etl/cache/nyc_borough_boundary.json.gz"
+    },
+    {
+      "key": "nj_counties_4",
+      "name": "NJGIN County Boundaries (NJ_Counties_3857/0)",
+      "url": "https://services2.arcgis.com/XVOqAjTOJ5P6ngMu/arcgis/rest/services/NJ_Counties_3857/FeatureServer/0/query",
+      "auth": "none",
+      "recordCount": 4,
+      "cachedFile": "etl/cache/nj_counties_4.json.gz"
+    }
+  ],
+  "counts": {
+    "totalParcels": 5482,
+    "conedNetworks": 89,
+    "conedNwsNetworks": 12,
+    "coned460vTransformers": 2932,
+    "ixpHubs": 6,
+    "nycTotal": 2956,
+    "nycByBorough": {
+      "MN": 230,
+      "BK": 1029,
+      "QN": 1065,
+      "BX": 506,
+      "SI": 126
+    },
+    "nycExemptUnder25k": 1256,
+    "nycLl84Matched": 1484,
+    "nycMeteredKwh": 1401,
+    "nycMeteredPeakValid": 33,
+    "nycDerivedPeak": 1368,
+    "nycDobMatched": 1742,
+    "nycDobOver1200A": 174,
+    "nycDob601To1200A": 164,
+    "nycConedNws": 1408,
+    "nycConed460vWithin250m": 517,
+    "nycSfha": 592,
+    "njTotal": 2526,
+    "njByCounty": {
+      "HUDSON": 469,
+      "BERGEN": 1148,
+      "ESSEX": 578,
+      "UNION": 331
+    },
+    "njByUtility": {
+      "PSEG": 2229,
+      "RECO": 228,
+      "JCPL": 68,
+      "MUNI": 1
+    },
+    "njSeaMeadowlands": 359,
+    "njUez": 562,
+    "njSfha": 777
+  },
+  "empiricalCalibration": {
+    "validPeakSampleN": 37,
+    "validLfSampleN": 38,
+    "rejectedCorruptPeakCount": 4,
+    "peakWattsPerSfP25": 0.881,
+    "peakWattsPerSfMedian": 1.208,
+    "peakWattsPerSfP75": 3.306,
+    "peakWattsPerSfP90": 5.925,
+    "loadFactorP25": 0.304,
+    "loadFactorMedian": 0.426,
+    "loadFactorP75": 0.506
+  },
+  "njAreaModel": {
+    "provenanceTag": "MOD",
+    "reason": "NJGIN MOD-IV has no numeric building SQ_FT column; Shape__Area is Web Mercator (1.74x inflated) and strictly ignored.",
+    "formula": "min(sqrt((CALC_ACRE*43560*0.42) * (IMPRVT_VAL/85)), lotSf*maxFAR, (IMPRVT_VAL/85)*2.5), floor 12,000 sf"
+  },
+  "dataGapHonestyTable": [
+    {
+      "attribute": "Parcel Address, Zoning, Year Built, Lot Area",
+      "nyc": "PLUTO 64uk-42ks [REC]",
+      "nj": "NJGIN MOD-IV (CALC_ACRE, never Shape__Area) [REC]"
+    },
+    {
+      "attribute": "Owner Legal Entity Name",
+      "nyc": "PLUTO ownername [REC]",
+      "nj": "REDACTED statewide under NJ Daniel's Law (P.L. 2020, c. 125); mailing ST_ADDRESS preserved [REDACTED]"
+    },
+    {
+      "attribute": "Building Gross Floor Area (sq ft)",
+      "nyc": "PLUTO bldgarea [REC]",
+      "nj": "Modelled from CALC_ACRE & IMPRVT_VAL (no SQ_FT column in MOD-IV) [MOD]"
+    },
+    {
+      "attribute": "Annual Electricity Consumption (kWh)",
+      "nyc": "LL84 5zyy-y8am (2025/2024) + Monthly fvp3-gcb2 [MET] if matched else [MOD]",
+      "nj": "None — Class 4B industrial statutorily exempt from NJBPU benchmarking (P.L. 2018, c. 17) [MOD]"
+    },
+    {
+      "attribute": "Peak Electrical Demand (kW)",
+      "nyc": "LL84 annual_maximum_demand_kw passing LF <= 1.0 sanity gate [MET]; else derived via empirical LF [DER] or [MOD]",
+      "nj": "None — modelled from empirical NYC industrial W/sf median [MOD]"
+    },
+    {
+      "attribute": "Installed Service Capacity (A / kVA)",
+      "nyc": "DOB NOW dm9a-ab7w + xmmq-y7za (601-1200A, >1200A, floor_kva) [REC] where filed else [MOD]",
+      "nj": "None in public open data [MOD]"
+    },
+    {
+      "attribute": "Distribution Grid & Transformer Headroom",
+      "nyc": "ConEd CECONY_EVM_Prod 460V + NetworkLCSD + CE_NWS (NEVER NodalHCV PV export) [REC]",
+      "nj": "Utility territory verified via NJDEP Utilities/10 (PSE&G/RECO/JCP&L) [REC]; feeder headroom unavailable [UNAVAIL]"
+    },
+    {
+      "attribute": "Flood Hazard (100-yr / 500-yr SFHA)",
+      "nyc": "PLUTO firm07_flag & pfirm15_flag + FEMA NFHL L28 [REC]",
+      "nj": "NJDEP Hydrography/43 + FEMA NFHL L28 [REC]"
+    },
+    {
+      "attribute": "Residential Setback (distToResFt)",
+      "nyc": "Exact GIS boundary distance to NYC DCP nyzd R* districts [DER]",
+      "nj": "Exact GIS boundary distance to NJDEP Land_lu/13 Residential polygons [DER]"
+    },
+    {
+      "attribute": "Fiber Distance & SMF-28 RTT",
+      "nyc": "Verified PeeringDB coordinates + SMF-28 1.35x tortuosity physics [DER/MOD]",
+      "nj": "Verified PeeringDB coordinates + SMF-28 1.35x tortuosity physics [DER/MOD]"
+    }
+  ],
+  "artifacts": {
+    "parcels.json": {
+      "sha256": "da33c63e2238da36866a1eef9ce5832f75da5de2787be2b84720b485761a3698",
+      "rawBytes": 2211376,
+      "gzipBytes": 396265
+    },
+    "coned-networks.geojson": {
+      "sha256": "922a30ef380c572e9045241de12adb92838494e1f79261c847298561d14fe7fa",
+      "rawBytes": 130437,
+      "gzipBytes": 21445
+    },
+    "nj-utilities.geojson": {
+      "sha256": "4011ba4c39ae188048dd901bcb653200708aad44fe5c2de57d0c19ec35b22114",
+      "rawBytes": 19276,
+      "gzipBytes": 4739
+    },
+    "hubs-and-benchmarks.json": {
+      "sha256": "ea26624194392fc88411015c4be665fd070c043328ec23f676c4d1ad1e15212d",
+      "rawBytes": 3346,
+      "gzipBytes": 1560
+    },
+    "corridor-wireframe.geojson": {
+      "sha256": "d5f462bccd677dce23f7d59cdb7ac3b81e72f018c9578738fc091d1a18b9ef28",
+      "rawBytes": 16747,
+      "gzipBytes": 4524
+    }
+  },
+  "totalDataRawBytes": 2381182,
+  "totalDataGzipBytes": 428533
+}

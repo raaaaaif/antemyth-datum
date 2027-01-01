@@ -1,0 +1,21 @@
+# OS & Editor
+.DS_Store
+*.swp
+*.swo
+
+# Python / ETL Cache
+__pycache__/
+*.pyc
+.pytest_cache/
+etl/cache/
+
+# Node / Vite App
+app/node_modules/
+app/dist/
+app/.vite/
+*.tsbuildinfo
+
+# Logs & Temp
+*.log
+.env
+.env.local
